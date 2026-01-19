@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" >
+    <title>Fauxllowers</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><strong>Fauxllowers</strong></li>
+        </ul>
+    </nav>
+    <div class="main">
+        <p>Upload your follower JSON file and following JSON file from instagram to see your following that doesn't follow you back. Please note, this is not live. You must redownload these files when these numbers change</p>
+        <form>
+            <label>
+                <h4>Upload your followers file:</h4>
+                <input type="file" id="followers" placeholder="" />
+            </label>
+            <label>
+                <h4>Upload your following file:</h4>
+                <input type="file" id="following" />
+            </label>
+            <button id="analyze">Analyze</button>
+        </form>
+        <div id="results" class="results">
+
+        </div>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>
